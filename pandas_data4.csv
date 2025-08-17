@@ -1,0 +1,12 @@
+day,city,temperature,windspeed,event
+01-02-2003,new york,32,6,rain
+02-02-2003,new york,35,5,sunny
+03-02-2003,new york,32,6,snow
+04-02-2003,new york,31,28,sunny
+01-02-2003,mumbai,40,9,sunny
+02-02-2003,mumbai,33,7,fog
+03-02-2003,mumbai,36,5,fog
+04-02-2003,mumbai,30,6,rain
+01-02-2003,paris,38,7,sunny
+02-02-2002,paris,39,9,cloudy
+04-02-2003,paris,31,3,cloudy
